@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>PreviewV · VFX shot review and estimating</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="index.html" class="brand" aria-label="PreviewV home">
+        <svg width="31" height="28" viewBox="0 0 31 28" aria-hidden="true">
+          <path d="M1 3h7l8 16 8-16h6L18 26h-5Z" fill="currentColor"/>
+          <path d="M12 3h8l-4 8Z" fill="currentColor"/>
+        </svg>
+        PreviewV
+      </a>
+      <nav aria-label="Main">
+        <a aria-current="page" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">VFX review and estimating</p>
+        <h1>Review the cut.<br><em>Plan each shot.</em></h1>
+        <p class="lead">PreviewV is a desktop app for visual effects teams. Compare shot versions, draw notes on frames and estimate the work behind each shot.</p>
+        <a class="action" href="#sheets">How Google Sheets works <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <div class="viewer">
+          <div class="strip"><span><i></i> Shot review</span><span>DEMO_010</span></div>
+          <svg viewBox="0 0 560 300" role="img" aria-label="Illustration of a fictional shot with a review note highlighting a bright edge">
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1">
+                <stop stop-color="#202544"/><stop offset=".52" stop-color="#938299"/>
+                <stop offset=".8" stop-color="#ffc29d"/><stop offset="1" stop-color="#ee9372"/>
+              </linearGradient>
+              <linearGradient id="rock" x2="0.8" y2="0.8">
+                <stop stop-color="#163c4c"/><stop offset="1" stop-color="#081422"/>
+              </linearGradient>
+              <linearGradient id="sea" x2="0" y2="1">
+                <stop stop-color="#b5b4c1"/><stop offset="1" stop-color="#24425b"/>
+              </linearGradient>
+              <linearGradient id="sun" x2="0" y2="1">
+                <stop stop-color="#fff3ce"/><stop offset="1" stop-color="#ffb18f"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#sky)" d="M0 0h560v300H0z"/>
+            <circle cx="328" cy="175" r="77" fill="url(#sun)"/>
+            <path fill="#ffd2b3" opacity=".35" d="M180 131h215l-89 3H167zM354 114h83l76 2H333zM83 143h134l-106 3z"/>
+            <path fill="#895d79" opacity=".6" d="M0 182l121-40 56 18 81 34 36-6 81 14 98-64 87 30v75H0z"/>
+            <path fill="#51516d" d="M0 191l55-14 122 35 50-13 24 4 52 11 53-4 39-10 113-22 52-35v86H0z"/>
+            <path fill="url(#sea)" d="M0 220h560v80H0z"/>
+            <path fill="#ffdab2" opacity=".67" d="M260 221h123l-74 3zM353 229l-51 1 28-2zM286 235h76l-28 2zM272 244h68l-24 2zM281 254h97l-52 2zM300 273h49l-35 2z"/>
+            <path fill="url(#rock)" d="M0 58l63 35 84 30 26 42 84 41 14 22-126 32 12 10-56 30H0z"/>
+            <path fill="#446177" d="M0 58l63 35 84 30 26 42-40-31-65-26zM175 172l82 34-43-7z"/>
+            <path fill="#182438" d="M560 152l-65 17-21 23-70 25-22 22 69 8-48 24-72 29h229z"/>
+            <path fill="#090f19" d="M0 192l112 28-26 11 89 5 60 15-90 9 52 21 72 19H0z"/>
+            <g fill="none" stroke="#a1ffe0" stroke-linecap="round" stroke-width="2.6">
+              <path d="M167 114c-14-21-80-5-72 22s79 28 85 1c4-17-25-33-53-27"/>
+              <path d="M229 66q-26 5-49 41l3-16m-3 16 17-6"/>
+            </g>
+            <text x="239" y="70" fill="#aeffe1" font-size="15" font-weight="600">Soften edge</text>
+          </svg>
+          <div class="timeline" aria-hidden="true">
+            <div class="readout"><span>▶　 Frame 048</span><span>120 frames</span></div>
+            <div class="rail"><b></b></div>
+            <div class="clips"><span>010</span><span>020</span><span>030</span><span>040</span></div>
+          </div>
+        </div>
+        <figcaption>Illustration with fictional shot data</figcaption>
+      </figure>
+    </section>
+    <section id="sheets">
+      <p class="eyebrow">Optional connection</p>
+      <h2>From a Google Sheet to a shot list</h2>
+      <p class="lead">Connect a spreadsheet to bring shot names, timing and notes into PreviewV. You can also work from a local Excel file without signing in.</p>
+      <ol class="steps">
+        <li><h3>Select a file</h3><p>Sign in through your browser and pick a spreadsheet. PreviewV requests access to files you select for the app.</p></li>
+        <li><h3>Estimate the work</h3><p>Choose the worksheets to import. Match shots to local clips, review the cut and assign time to each task.</p></li>
+        <li><h3>Confirm changes</h3><p>With edit access, preview your changes before updating a worksheet or creating a new version in the same spreadsheet.</p></li>
+      </ol>
+      <p class="fine">The desktop app handles sign-in and file access. This site contains product information only. <a href="privacy.html">Read the privacy policy</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <span>PreviewV</span>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
