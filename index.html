@@ -6,7 +6,10 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="color-scheme" content="dark">
-  <title>PreviewV · VFX shot review and estimating</title>
+  <title>PreviewV</title>
+  <meta name="application-name" content="PreviewV">
+  <meta name="description" content="PreviewV is a desktop app for reviewing visual effects shots and estimating work. Import a shot list from Google Sheets and export approved changes.">
+  <link rel="canonical" href="https://goginb.github.io/previewv-site/">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -21,18 +24,19 @@
       </a>
       <nav aria-label="Main">
         <a aria-current="page" href="index.html">Overview</a>
-        <a href="privacy.html">Privacy policy</a>
-        <a href="terms.html">Terms of use</a>
+        <a href="https://goginb.github.io/previewv-site/privacy.html">Privacy Policy</a>
+        <a href="https://goginb.github.io/previewv-site/terms.html">Terms of Use</a>
       </nav>
     </div>
   </header>
   <main class="wrap">
     <section class="intro">
       <div>
-        <p class="eyebrow">VFX review and estimating</p>
-        <h1>Review the cut.<br><em>Plan each shot.</em></h1>
-        <p class="lead">PreviewV is a desktop app for visual effects teams. Compare shot versions, draw notes on frames and estimate the work behind each shot.</p>
-        <a class="action" href="#sheets">How Google Sheets works <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow">Desktop app for visual effects teams</p>
+        <h1>PreviewV</h1>
+        <p class="lead">PreviewV helps artists compare video versions, mark up individual frames and review shots in sequence. Supervisors use it to estimate how much work each shot needs.</p>
+        <p class="intro-detail">You can work with local clips and Excel files or connect Google Sheets to import a shot list and save estimates.</p>
+        <a class="action" href="#sheets">How PreviewV uses Google Sheets <span aria-hidden="true">↓</span></a>
       </div>
       <figure>
         <div class="viewer">
@@ -80,23 +84,24 @@
       </figure>
     </section>
     <section id="sheets">
-      <p class="eyebrow">Optional connection</p>
-      <h2>From a Google Sheet to a shot list</h2>
-      <p class="lead">Connect a spreadsheet to bring shot names, timing and notes into PreviewV. You can also work from a local Excel file without signing in.</p>
+      <p class="eyebrow">Optional spreadsheet connection</p>
+      <h2>How PreviewV uses Google Sheets</h2>
+      <p class="lead">PreviewV uses the Google Drive API to download a spreadsheet you choose. It uses the Google Sheets API to compare estimates with the original worksheet and save the changes you approve.</p>
       <ol class="steps">
-        <li><h3>Select a file</h3><p>Sign in through your browser and pick a spreadsheet. PreviewV requests access to files you select for the app.</p></li>
-        <li><h3>Estimate the work</h3><p>Choose the worksheets to import. Match shots to local clips, review the cut and assign time to each task.</p></li>
-        <li><h3>Confirm changes</h3><p>With edit access, preview your changes before updating a worksheet or creating a new version in the same spreadsheet.</p></li>
+        <li><h3>Choose a spreadsheet</h3><p>In the desktop app, open File → Import → Google Sheets. Choose a file in Google Picker. PreviewV requests the <code>drive.file</code> permission for files you select.</p></li>
+        <li><h3>Plan the work</h3><p>Import the worksheets you need. PreviewV uses shot names and timecodes to match clips with rows. Review notes and enter estimates for each task.</p></li>
+        <li><h3>Review and export</h3><p>Choose File → Export to preview proposed edits. Confirm them to update the working sheet or create a new version in the same spreadsheet. Both options require edit access.</p></li>
       </ol>
-      <p class="fine">The desktop app handles sign-in and file access. This site contains product information only. <a href="privacy.html">Read the privacy policy</a>.</p>
+      <p class="detail">For example, an artist can flag a frame where an edge needs cleanup. A supervisor can review that frame and save a revised estimate for that shot. Video review and drawing run on the computer. The Google integration handles spreadsheets only. It does not use Google APIs to generate images or video.</p>
+      <p class="fine">This public site is available without an account. For details on file access, storage, sharing and deletion, see the <a href="https://goginb.github.io/previewv-site/privacy.html">PreviewV Privacy Policy</a>.</p>
     </section>
   </main>
   <footer>
     <div class="wrap bar">
       <span>PreviewV</span>
       <nav aria-label="Legal">
-        <a href="privacy.html">Privacy policy</a>
-        <a href="terms.html">Terms of use</a>
+        <a href="https://goginb.github.io/previewv-site/privacy.html">Privacy Policy</a>
+        <a href="https://goginb.github.io/previewv-site/terms.html">Terms of Use</a>
       </nav>
     </div>
   </footer>
