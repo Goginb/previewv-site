@@ -86,13 +86,14 @@
     <section id="sheets">
       <p class="eyebrow">Optional spreadsheet connection</p>
       <h2>How PreviewV uses Google Sheets</h2>
-      <p class="lead">PreviewV uses the Google Drive API to download a spreadsheet you choose. It uses the Google Sheets API to compare estimates with the original worksheet and save the changes you approve.</p>
+      <p class="lead">Paste a spreadsheet link to import a shot list. PreviewV uses the Google Sheets API to read private worksheets, compare estimates with the source and save changes you approve.</p>
       <ol class="steps">
-        <li><h3>Choose a spreadsheet</h3><p>In the desktop app, open File → Import → Google Sheets. Choose a file in Google Picker. PreviewV requests the <code>drive.file</code> permission for files you select.</p></li>
+        <li><h3>Paste a link</h3><p>Press F2 to open an estimate and choose File → Import → Google Sheets. Paste the link and sign in if needed. Public spreadsheets can be read without signing in.</p></li>
         <li><h3>Plan the work</h3><p>Import the worksheets you need. PreviewV uses shot names and timecodes to match clips with rows. Review notes and enter estimates for each task.</p></li>
-        <li><h3>Review and export</h3><p>Choose File → Export to preview proposed edits. Confirm them to update the working sheet or create a new version in the same spreadsheet. Both options require edit access.</p></li>
+        <li><h3>Review and export</h3><p>Use Send Updates to review changes grouped by the original worksheet. Confirm to save them. You can also create a version in the same spreadsheet. Both actions require edit access.</p></li>
       </ol>
-      <p class="detail">For example, an artist can flag a frame where an edge needs cleanup. A supervisor can review that frame and save a revised estimate for that shot. Video review and drawing run on the computer. The Google integration handles spreadsheets only. It does not use Google APIs to generate images or video.</p>
+      <p class="detail">PreviewV requests the Google Sheets <code>spreadsheets</code> permission for reading private shot lists and writing estimates. Google grants this permission across all spreadsheets your account can access. PreviewV works only with the spreadsheet you link. It does not browse your Drive or delete files.</p>
+      <p class="detail">Video review and drawing run on the computer. PreviewV uses Google APIs only for spreadsheet access. It does not generate images or video with Google data.</p>
       <p class="fine">This public site is available without an account. For details on file access, storage, sharing and deletion, see the <a href="https://goginb.github.io/previewv-site/privacy.html">PreviewV Privacy Policy</a>.</p>
     </section>
   </main>
